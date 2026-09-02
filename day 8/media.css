@@ -1,0 +1,36 @@
+@media (max-width: 700px) {
+
+    nav {
+        width: 90%;
+    }
+
+    .links {
+        gap: 8px;
+    }
+
+    .home {
+        height: 500px;
+    }
+
+    .welcome {
+        margin-top: 80px;
+    }
+
+    .welcome p {
+        width: 90%;
+        margin: auto;
+    }
+
+    .about {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 50%;
+    }
+
+    .text {
+        width: 100%;
+    }
+}

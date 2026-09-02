@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="My personal portfolio page">
+
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+
+        <h1>My Portfolio</h1>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#courses">Courses</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is Your Name.
+                I am a student and I am learning
+                <strong>HTML</strong> and web development.
+            </p>
+
+            <p>
+                I am still learning and I want to improve
+                my <em>coding skills</em>.
+            </p>
+
+            <img src="images/profile.jpg" alt="My profile picture" width="200">
+
+            <p>
+                I am interested in <mark>web development</mark>.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Skills Section -->
+        <section id="skills">
+
+            <h2>My Skills</h2>
+
+            <h3>My Skills</h3>
+
+            <ul>
+                <li>HTMl</li>
+                <li>code writting</li>
+                <li>supporting</li>
+                <li>Teamwork</li>
+            </ul>
+
+            <h3>My Learning Steps</h3>
+
+            <ol>
+                <li>Learn hoe to be a web developer</li>
+                <li>Learn a new lamguage</li>
+                <li>Learn how to be better at coding</li>
+            </ol>
+
+            <p>
+                I am learning <strong>HTML</strong> first,
+                then I will learn <em>CSS</em> and then JavaScript.
+            </p>
+
+            <p>
+                This is my <span>learning journey</span>.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Courses Section دي للكورسات كتعريف  -->
+        <section id="courses">
+
+            <h2>My Courses</h2>
+
+            <table border="1">
+
+                <caption>My Courses</caption>
+
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Duration</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>HTML</td>
+                        <td>1 Weeks</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>CSS</td>
+                        <td>2 Weeks</td>
+                        <td>Learning</td>
+                    </tr>
+
+                    <tr>
+                        <td rowspan="2">JavaScript</td>
+                        <td>1 Weeks</td>
+                        <td>Not Started</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Total Courses: 3</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- Gallery Section الصور الي المفروض ارفقها-->
+        <section id="gallery">
+
+            <h2>My Gallery</h2>
+
+            <figure>
+                <img src="images/photo1.png.png" alt="My first project" width="200">
+                <figcaption>My First Project</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/photo2.png.jpg" alt="My coding workspace" width="200">
+                <figcaption>My Coding Workspace</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/photo3.png (2).jpg" alt="My learning journey" width="200">
+                <figcaption>My Learning Journey</figcaption>
+            </figure>
+
+        </section>
+
+        <hr>
+
+        <!-- Contact Form -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone">
+
+                <br><br>
+
+                <label for="birthdate">Date of Birth:</label>
+                <input type="date" id="birthdate" name="birthdate">
+
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message"
+                    placeholder="Write your message"></textarea>
+
+                <br><br>
+
+                <label for="subject">Choose a subject:</label>
+
+                <select id="subject" name="subject">
+
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+
+                </select>
+
+                <br><br>
+
+                <p>Preferred contact method:</p>
+
+                <input type="radio" id="contactEmail"
+                    name="contactMethod" value="email">
+                <label for="contactEmail">Email</label>
+
+                <input type="radio" id="contactPhone"
+                    name="contactMethod" value="phone">
+                <label for="contactPhone">Phone</label>
+
+                <br><br>
+
+                <input type="checkbox" id="agree"
+                    name="agree" required>
+                <label for="agree">I agree to the terms</label>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+
+                <button type="reset">Reset</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- FAQ Section -->
+        <section id="faq">
+
+            <h2>FAQ</h2>
+
+            <details>
+                <summary>What am I learning?</summary>
+                <p>I am learning HTML and web development.</p>
+            </details>
+
+            <details>
+                <summary>Why am I learning HTML?</summary>
+                <p>I want to learn how to be a web developer.</p>
+            </details>
+
+            <details>
+                <summary>What will I learn next?</summary>
+                <p>I will learn CSS and JavaScript.</p>
+            </details>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+
+        <address>
+            Email: hanatareksrour@gmail.com
+        </address>
+
+        <p>
+            &copy; 2026 My Portfolio
+        </p>
+
+        <p>
+            <a href="https://www.github.com" target="_blank">
+                GitHub
+            </a>
+        </p>
+
+        <p>
+            Thank you for visiting my portfolio.&nbsp;
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

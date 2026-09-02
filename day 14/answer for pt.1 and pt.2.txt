@@ -1,0 +1,22 @@
+part 1 choose :
+
+1. array  جديدة بنفس الطول
+
+2.find 
+3.array جديدة بالعناصر الي حققت الشرط
+ 
+4.undefined
+
+5.arrays
+
+part 2 true or false :
+
+1.false
+
+2.true
+
+3.true
+
+4.true
+
+5.false
